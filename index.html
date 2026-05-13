@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎮 Adivina el Número v1.3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- BOTONES FLOTANTES -->
+<button id="btnModoOscuro" class="btn-float" style="right: 70px;">🌙</button>
+<button id="btnIdioma" class="btn-float">🇪🇸</button>
+
+<!-- MENU -->
+<div id="pantallaMenu" class="pantalla activa">
+    <div class="container">
+        <h1>🎮 <span data-i18n="titulo">Adivina el Número</span></h1>
+        <p data-i18n="subtitulo">Supervivencia lógica</p>
+
+        <label for="dificultad" data-i18n="dificultad">Dificultad:</label>
+        <select id="dificultad">
+            <option value="50"  data-i18n="facil">Fácil (1–50)</option>
+            <option value="100" data-i18n="medio" selected>Medio (1–100)</option>
+            <option value="500" data-i18n="dificil">Difícil (1–500)</option>
+        </select>
+
+        <button id="btnComenzar" data-i18n="comenzar">Comenzar</button>
+    </div>
+</div>
+
+<!-- JUEGO -->
+<div id="pantallaJuego" class="pantalla">
+    <div class="container">
+        <h1>🎯 <span data-i18n="juego">Juego</span></h1>
+
+        <input id="inputNumero" type="number" data-i18n-placeholder="placeholder">
+        <button id="btnIntentar" data-i18n="intentar">Probar</button>
+
+        <div id="mensaje"></div>
+
+        <div id="timer">
+            <span id="timerNumero">0</span>
+        </div>
+
+        <ul id="historial"></ul>
+    </div>
+</div>
+
+<!-- VICTORIA -->
+<div id="pantallaVictoria" class="pantalla">
+    <div class="container">
+        <h1>🏆 <span data-i18n="victoria">¡Victoria!</span></h1>
+        <div id="resumen"></div>
+        <button id="btnReiniciar1" data-i18n="jugarOtraVez">Jugar otra vez</button>
+        <button id="btnMenu1" data-i18n="menu">Menú</button>
+    </div>
+</div>
+
+<!-- DERROTA -->
+<div id="pantallaDerrota" class="pantalla">
+    <div class="container">
+        <h1>💀 <span data-i18n="derrota">Derrota</span></h1>
+        <div id="resumenDerrota"></div>
+        <button id="btnReiniciar2" data-i18n="intentarDeNuevo">Intentar de nuevo</button>
+        <button id="btnMenu2" data-i18n="menu">Menú</button>
+    </div>
+</div>
+
+<!-- SFX -->
+<audio id="sfxClick" src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_c8c8d1b2c1.mp3?filename=click-124467.mp3"></audio>
+<audio id="sfxWin"   src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_8d1c7f8c9a.mp3?filename=success-1-6297.mp3"></audio>
+<audio id="sfxLose"  src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_4f4f0a3c5d.mp3?filename=error-126627.mp3"></audio>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

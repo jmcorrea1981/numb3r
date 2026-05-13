@@ -1,0 +1,101 @@
+:root {
+    --bg: linear-gradient(135deg, #dfe9f3, #ffffff);
+    --card: #fff;
+    --text: #333;
+    --accent: #4caf50;
+}
+
+body.dark-mode {
+    --bg: linear-gradient(135deg, #1a1a2e, #16213e);
+    --card: #0f3460;
+    --text: #eaeaea;
+    --accent: #e94560;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    height: 100vh;
+    overflow: hidden;
+}
+
+.pantalla {
+    display: none;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.pantalla.activa {
+    display: flex;
+}
+
+.container {
+    width: 90%;
+    max-width: 400px;
+    background: var(--card);
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 10px;
+    border: none;
+}
+
+button {
+    background: var(--accent);
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    transform: scale(1.03);
+}
+
+/* TIMER */
+#timer {
+    margin: 15px auto;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* HISTORY */
+#historial {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}
+
+#historial li {
+    margin: 5px;
+    padding: 5px;
+    border-radius: 8px;
+    color: white;
+}
+
+.mayor { background: #2196f3; }
+.menor { background: #ff9800; }
+.correcto { background: #4caf50; }
+
+/* FLOATING BUTTONS */
+.btn-float {
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    width: 45px;
+    border-radius: 50%;
+    padding: 0;
+    font-size: 20px;
+}
